@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 183
-- infra: maintenance and dependency updates (2026-12-14 13:40)
+## Sprint 184
+- infra: maintenance and dependency updates (2026-12-15 07:47)
